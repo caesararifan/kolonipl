@@ -1,0 +1,350 @@
+/* --- General & Reset Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Membuat scroll navigasi lebih halus */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background-image: url('https://images.unsplash.com/photo-1552346981-3758b5b54a23?q=80&w=1974&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    line-height: 1.6;
+}
+
+h2, h3 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* --- Frosted Glass Card Effect --- */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+.card.full-width {
+    width: 100%;
+}
+
+.card p {
+    color: #e0e0e0;
+}
+
+/* --- Header / Navbar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: rgba(0, 0, 0, 0.4);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: #d1b59a;
+}
+
+/* --- Grid Layouts --- */
+.grid {
+    display: grid;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+/* Hapus margin bottom pada grid terakhir di sebuah section */
+.grid:last-child {
+    margin-bottom: 0;
+}
+
+.two-cols {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.three-cols {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.card.image-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.card.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+.card.image-card:hover img {
+    transform: scale(1.05); /* Efek zoom halus pada gambar */
+}
+
+/* --- Team Section --- */
+.team-member {
+    text-align: center; /* Konten di tengah */
+}
+
+.team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto; /* Memberi jarak bawah dari gambar */
+    border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.team-member h3 {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.team-member p {
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: #d1b59a;
+}
+
+
+/* --- Contact Form (NEW) --- */
+.contact-form {
+    text-align: left; /* Pastikan teks di dalam form rata kiri */
+}
+
+.contact-form .form-row {
+    display: flex;
+    gap: 20px; /* Jarak antar kolom */
+    margin-bottom: 1.5rem; /* Jarak antar baris */
+}
+
+.contact-form .form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form .form-group.full-width {
+    flex-basis: 100%;
+}
+
+.contact-form label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #F0EBE3;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: transparent;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #8A5E40;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.btn {
+    padding: 12px 30px;
+    background-color: #d1b59a;
+    color: #2c1e12;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    align-self: flex-start;
+}
+
+.btn:hover {
+    background-color: #b89c82;
+}
+
+/* Tombol khusus di Contact Form */
+.contact-form .btn {
+    padding: 15px;
+    background-color: #c74343;
+    color: #ffffff;
+    width: 100%;
+    text-transform: uppercase;
+    margin-top: 1rem;
+}
+
+.contact-form .btn:hover {
+    background-color: #a83333;
+}
+
+
+/* --- Address Section --- */
+.location-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10rem;
+    text-decoration: none;
+    color: #fff;
+    transition: color 0.3s ease, transform 0.3s ease;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+.location-icon:hover {
+    color: #d1b59a;
+    transform: scale(1.1);
+}
+
+/* --- Footer --- */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(0, 0, 0, 0.6);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer p {
+    text-align: center;
+    flex-grow: 1;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #d1b59a;
+}
+
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .grid.two-cols, .grid.three-cols {
+        grid-template-columns: 1fr;
+    }
+
+    .grid.two-cols.reverse > div:first-child {
+        grid-row-start: 2;
+    }
+
+    .grid.two-cols.reverse > div:last-child {
+        grid-row-start: 1;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    /* Penyesuaian untuk formulir kontak */
+    .contact-form .form-row {
+        flex-direction: column;
+        gap: 0;
+        margin-bottom: 0;
+    }
+
+    .contact-form .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Membuat semua tombol menjadi lebar penuh di mobile */
+    .btn {
+        align-self: stretch;
+        text-align: center;
+        width: 100%;
+    }
+
+    .location-icon {
+        font-size: 6rem;
+    }
+
+    .footer {
+        flex-direction: column;
+        justify-content: center;
+    }
+}
